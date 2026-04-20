@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anchor"
+version = "0.1.0"
+description = "Personal deadline and executive function management CLI"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0",
+    "pyyaml>=6.0",
+    "pdfplumber>=0.10",
+    "python-docx>=1.0",
+    "click>=8.1",
+    "python-dateutil>=2.8",
+]
+
+[project.scripts]
+anchor = "anchor.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
